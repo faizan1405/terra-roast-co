@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-espresso: #0E0B0A;
+  --color-charcoal: #181311;
+  --color-bone: #F5EFE6;
+  --color-muted: #A69C91;
+  --color-gold: #D99B26;
+  --color-berry: #C84B31;
+}
+
+html, body {
+  background-color: #0E0B0A;
+  color: #F5EFE6;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+.font-mono-spec {
+  font-family: var(--font-mono);
+}
+
+/* Restored Hero "Zero Compromise." Outline-to-Gold Light-Up Hover */
+.text-outline-gold {
+  color: transparent;
+  -webkit-text-stroke: 1.4px #D99B26;
+  transition: color 0.42s cubic-bezier(0.22, 1, 0.36, 1), text-shadow 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  cursor: default;
+}
+.text-outline-gold:hover,
+.text-outline-gold:hover * {
+  color: #D99B26;
+  text-shadow: 0 0 28px rgba(217, 155, 38, 0.38);
+}
+
+/* Hairline editorial nav underline */
+.nav-link-underline {
+  position: relative;
+}
+.nav-link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 1.5px;
+  background: #D99B26;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.nav-link-underline:hover::after,
+.nav-link-underline:focus-visible::after {
+  transform: scaleX(1);
+}
+
+/* Magnetic editorial fill-slide CTA */
+.btn-fill-slide {
+  position: relative;
+  overflow: hidden;
+  background: #D99B26;
+  color: #0E0B0A;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+}
+.btn-fill-slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #F5EFE6;
+  transform: translateX(-101%);
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: 0;
+}
+.btn-fill-slide:hover::before {
+  transform: translateX(0);
+}
+.btn-fill-slide:hover {
+  box-shadow: 0 12px 32px rgba(217, 155, 38, 0.22);
+}
+.btn-fill-slide:active {
+  transform: scale(0.98);
+}
+.btn-fill-slide > span {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes marquee-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 28s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee { animation: none; }
+}

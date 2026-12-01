@@ -1,0 +1,21 @@
+{
+  "project": "TERRA ROAST CO.",
+  "protectedSince": "2026-12-01",
+  "requiredPatterns": [
+    { "name": "Restored Zero Compromise Outline-to-Gold Hover", "file": "src/index.css", "contains": ".text-outline-gold:hover" },
+    { "name": "Option 01 Editorial Serif (Cormorant Garamond)", "file": "src/main.tsx", "contains": "@fontsource/cormorant-garamond" },
+    { "name": "GSAP SplitText Reveals", "file": "src/App.tsx", "contains": "new SplitText(" },
+    { "name": "Pinned Hero Scroll Choreography", "file": "src/App.tsx", "contains": "pin: true" },
+    { "name": "Synchronous SPA Unmount Revert (No removeChild Crash)", "file": "src/App.tsx", "contains": "gsapRevertRef.current?.()" },
+    { "name": "Restored Footer Reveals", "file": "src/App.tsx", "contains": ".footer-watermark" },
+    { "name": "Tactile GrindSelector Component", "file": "src/components/GrindSelector.tsx", "contains": "GrindTextureVisual" },
+    { "name": "Persistent localStorage Cart", "file": "src/App.tsx", "contains": "terra_roast_bag_v1" }
+  ],
+  "requiredAssets": [
+    "public/assets/bag-ethiopia-cutout.png",
+    "public/assets/bag-colombia-cutout.png",
+    "public/assets/bag-guatemala-cutout.png",
+    "public/assets/macro-pour-splash.png",
+    "public/assets/hero-bag-stage.png"
+  ]
+}
